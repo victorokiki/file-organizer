@@ -175,3 +175,7 @@ Moves use `os.rename` inside one folder tree. On Windows `os.rename` refuses to 
 - On POSIX there is a small window between the existence check and the rename in which another process could create the same file name. Windows does not have this gap.
 - The undo log lives in the target folder. If you delete it, that run cannot be undone automatically.
 - Date sorting uses modification time, not photo EXIF dates.
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE).
